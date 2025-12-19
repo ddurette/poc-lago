@@ -1,0 +1,604 @@
+{
+  "events": [
+    {
+      "transaction_id": "transaction_easyfree-1-0",
+      "external_subscription_id": "frais_easyfree-1",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764602732.972
+    },
+    {
+      "transaction_id": "transaction_easyfree-2-1",
+      "external_subscription_id": "frais_easyfree-2",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764618473.629
+    },
+    {
+      "transaction_id": "transaction_easyfree-3-2",
+      "external_subscription_id": "frais_easyfree-3",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764558718.446
+    },
+    {
+      "transaction_id": "transaction_easyfree-4-3",
+      "external_subscription_id": "frais_easyfree-4",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764618239.474
+    },
+    {
+      "transaction_id": "transaction_easyfree-5-4",
+      "external_subscription_id": "frais_easyfree-5",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764624083.752
+    },
+    {
+      "transaction_id": "transaction_easyfree-6-5",
+      "external_subscription_id": "frais_easyfree-6",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764578271.593
+    },
+    {
+      "transaction_id": "transaction_easyfree-7-6",
+      "external_subscription_id": "frais_easyfree-7",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764602467.257
+    },
+    {
+      "transaction_id": "transaction_easyfree-8-7",
+      "external_subscription_id": "frais_easyfree-8",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764621881.717
+    },
+    {
+      "transaction_id": "transaction_easyfree-9-8",
+      "external_subscription_id": "frais_easyfree-9",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764573997.098
+    },
+    {
+      "transaction_id": "transaction_easyfree-10-9",
+      "external_subscription_id": "frais_easyfree-10",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764631940.569
+    },
+    {
+      "transaction_id": "transaction_easyfree-11-10",
+      "external_subscription_id": "frais_easyfree-11",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764621784.100
+    },
+    {
+      "transaction_id": "transaction_easyfree-12-11",
+      "external_subscription_id": "frais_easyfree-12",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764604057.505
+    },
+    {
+      "transaction_id": "transaction_easyfree-13-12",
+      "external_subscription_id": "frais_easyfree-13",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764600787.911
+    },
+    {
+      "transaction_id": "transaction_easyfree-14-13",
+      "external_subscription_id": "frais_easyfree-14",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764584080.914
+    },
+    {
+      "transaction_id": "transaction_easyfree-15-14",
+      "external_subscription_id": "frais_easyfree-15",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764614736.673
+    },
+    {
+      "transaction_id": "transaction_easyfree-16-15",
+      "external_subscription_id": "frais_easyfree-16",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764566869.682
+    },
+    {
+      "transaction_id": "transaction_easyfree-17-16",
+      "external_subscription_id": "frais_easyfree-17",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764582647.631
+    },
+    {
+      "transaction_id": "transaction_easyfree-18-17",
+      "external_subscription_id": "frais_easyfree-18",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764610716.871
+    },
+    {
+      "transaction_id": "transaction_easyfree-19-18",
+      "external_subscription_id": "frais_easyfree-19",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764610283.990
+    },
+    {
+      "transaction_id": "transaction_easyfree-20-19",
+      "external_subscription_id": "frais_easyfree-20",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764549638.811
+    },
+    {
+      "transaction_id": "transaction_easyfree-21-20",
+      "external_subscription_id": "frais_easyfree-21",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764583456.578
+    },
+    {
+      "transaction_id": "transaction_easyfree-22-21",
+      "external_subscription_id": "frais_easyfree-22",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764556799.517
+    },
+    {
+      "transaction_id": "transaction_easyfree-23-22",
+      "external_subscription_id": "frais_easyfree-23",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764591478.402
+    },
+    {
+      "transaction_id": "transaction_easyfree-24-23",
+      "external_subscription_id": "frais_easyfree-24",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764574807.653
+    },
+    {
+      "transaction_id": "transaction_easyfree-25-24",
+      "external_subscription_id": "frais_easyfree-25",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764615099.545
+    },
+    {
+      "transaction_id": "transaction_easyfree-26-25",
+      "external_subscription_id": "frais_easyfree-26",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764583261.677
+    },
+    {
+      "transaction_id": "transaction_easyfree-27-26",
+      "external_subscription_id": "frais_easyfree-27",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764626352.389
+    },
+    {
+      "transaction_id": "transaction_easyfree-28-27",
+      "external_subscription_id": "frais_easyfree-28",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764589627.324
+    },
+    {
+      "transaction_id": "transaction_easyfree-29-28",
+      "external_subscription_id": "frais_easyfree-29",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764596131.828
+    },
+    {
+      "transaction_id": "transaction_easyfree-30-29",
+      "external_subscription_id": "frais_easyfree-30",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764629040.137
+    },
+    {
+      "transaction_id": "transaction_easyfree-31-30",
+      "external_subscription_id": "frais_easyfree-31",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764606400.670
+    },
+    {
+      "transaction_id": "transaction_easyfree-32-31",
+      "external_subscription_id": "frais_easyfree-32",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764559018.750
+    },
+    {
+      "transaction_id": "transaction_easyfree-33-32",
+      "external_subscription_id": "frais_easyfree-33",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764630769.414
+    },
+    {
+      "transaction_id": "transaction_easyfree-34-33",
+      "external_subscription_id": "frais_easyfree-34",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764555678.765
+    },
+    {
+      "transaction_id": "transaction_easyfree-35-34",
+      "external_subscription_id": "frais_easyfree-35",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764596631.221
+    },
+    {
+      "transaction_id": "transaction_easyfree-36-35",
+      "external_subscription_id": "frais_easyfree-36",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764566779.851
+    },
+    {
+      "transaction_id": "transaction_easyfree-37-36",
+      "external_subscription_id": "frais_easyfree-37",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764601781.685
+    },
+    {
+      "transaction_id": "transaction_easyfree-38-37",
+      "external_subscription_id": "frais_easyfree-38",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764620757.907
+    },
+    {
+      "transaction_id": "transaction_easyfree-39-38",
+      "external_subscription_id": "frais_easyfree-39",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764621066.450
+    },
+    {
+      "transaction_id": "transaction_easyfree-40-39",
+      "external_subscription_id": "frais_easyfree-40",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764564092.096
+    },
+    {
+      "transaction_id": "transaction_easyfree-41-40",
+      "external_subscription_id": "frais_easyfree-41",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764606520.952
+    },
+    {
+      "transaction_id": "transaction_easyfree-42-41",
+      "external_subscription_id": "frais_easyfree-42",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764599751.121
+    },
+    {
+      "transaction_id": "transaction_easyfree-43-42",
+      "external_subscription_id": "frais_easyfree-43",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764558869.939
+    },
+    {
+      "transaction_id": "transaction_easyfree-44-43",
+      "external_subscription_id": "frais_easyfree-44",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764556898.132
+    },
+    {
+      "transaction_id": "transaction_easyfree-45-44",
+      "external_subscription_id": "frais_easyfree-45",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764569818.422
+    },
+    {
+      "transaction_id": "transaction_easyfree-46-45",
+      "external_subscription_id": "frais_easyfree-46",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764610896.410
+    },
+    {
+      "transaction_id": "transaction_easyfree-47-46",
+      "external_subscription_id": "frais_easyfree-47",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764582023.595
+    },
+    {
+      "transaction_id": "transaction_easyfree-48-47",
+      "external_subscription_id": "frais_easyfree-48",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764630474.043
+    },
+    {
+      "transaction_id": "transaction_easyfree-49-48",
+      "external_subscription_id": "frais_easyfree-49",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764550091.689
+    },
+    {
+      "transaction_id": "transaction_easyfree-50-49",
+      "external_subscription_id": "frais_easyfree-50",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764558054.511
+    },
+    {
+      "transaction_id": "transaction_easyfree-51-50",
+      "external_subscription_id": "frais_easyfree-51",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764607591.866
+    },
+    {
+      "transaction_id": "transaction_easyfree-52-51",
+      "external_subscription_id": "frais_easyfree-52",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764580270.829
+    },
+    {
+      "transaction_id": "transaction_easyfree-53-52",
+      "external_subscription_id": "frais_easyfree-53",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764623861.148
+    },
+    {
+      "transaction_id": "transaction_easyfree-54-53",
+      "external_subscription_id": "frais_easyfree-54",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764631513.264
+    },
+    {
+      "transaction_id": "transaction_easyfree-55-54",
+      "external_subscription_id": "frais_easyfree-55",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764564241.344
+    },
+    {
+      "transaction_id": "transaction_easyfree-56-55",
+      "external_subscription_id": "frais_easyfree-56",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764583988.679
+    },
+    {
+      "transaction_id": "transaction_easyfree-57-56",
+      "external_subscription_id": "frais_easyfree-57",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764551749.405
+    },
+    {
+      "transaction_id": "transaction_easyfree-58-57",
+      "external_subscription_id": "frais_easyfree-58",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764628227.838
+    },
+    {
+      "transaction_id": "transaction_easyfree-59-58",
+      "external_subscription_id": "frais_easyfree-59",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764593450.796
+    },
+    {
+      "transaction_id": "transaction_easyfree-60-59",
+      "external_subscription_id": "frais_easyfree-60",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764580449.049
+    },
+    {
+      "transaction_id": "transaction_easyfree-61-60",
+      "external_subscription_id": "frais_easyfree-61",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764557816.211
+    },
+    {
+      "transaction_id": "transaction_easyfree-62-61",
+      "external_subscription_id": "frais_easyfree-62",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764599554.721
+    },
+    {
+      "transaction_id": "transaction_easyfree-63-62",
+      "external_subscription_id": "frais_easyfree-63",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764597141.265
+    },
+    {
+      "transaction_id": "transaction_easyfree-64-63",
+      "external_subscription_id": "frais_easyfree-64",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764588322.794
+    },
+    {
+      "transaction_id": "transaction_easyfree-65-64",
+      "external_subscription_id": "frais_easyfree-65",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764603292.776
+    },
+    {
+      "transaction_id": "transaction_easyfree-66-65",
+      "external_subscription_id": "frais_easyfree-66",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764595080.065
+    },
+    {
+      "transaction_id": "transaction_easyfree-67-66",
+      "external_subscription_id": "frais_easyfree-67",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764580209.448
+    },
+    {
+      "transaction_id": "transaction_easyfree-68-67",
+      "external_subscription_id": "frais_easyfree-68",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764582685.344
+    },
+    {
+      "transaction_id": "transaction_easyfree-69-68",
+      "external_subscription_id": "frais_easyfree-69",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764602756.936
+    },
+    {
+      "transaction_id": "transaction_easyfree-70-69",
+      "external_subscription_id": "frais_easyfree-70",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764584908.241
+    },
+    {
+      "transaction_id": "transaction_easyfree-71-70",
+      "external_subscription_id": "frais_easyfree-71",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764610034.754
+    },
+    {
+      "transaction_id": "transaction_easyfree-72-71",
+      "external_subscription_id": "frais_easyfree-72",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764603189.427
+    },
+    {
+      "transaction_id": "transaction_easyfree-73-72",
+      "external_subscription_id": "frais_easyfree-73",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764579248.939
+    },
+    {
+      "transaction_id": "transaction_easyfree-74-73",
+      "external_subscription_id": "frais_easyfree-74",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764593548.147
+    },
+    {
+      "transaction_id": "transaction_easyfree-75-74",
+      "external_subscription_id": "frais_easyfree-75",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764573667.467
+    },
+    {
+      "transaction_id": "transaction_easyfree-76-75",
+      "external_subscription_id": "frais_easyfree-76",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764567597.768
+    },
+    {
+      "transaction_id": "transaction_easyfree-77-76",
+      "external_subscription_id": "frais_easyfree-77",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764619913.799
+    },
+    {
+      "transaction_id": "transaction_easyfree-78-77",
+      "external_subscription_id": "frais_easyfree-78",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764620333.674
+    },
+    {
+      "transaction_id": "transaction_easyfree-79-78",
+      "external_subscription_id": "frais_easyfree-79",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764624808.521
+    },
+    {
+      "transaction_id": "transaction_easyfree-80-79",
+      "external_subscription_id": "frais_easyfree-80",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764592902.518
+    },
+    {
+      "transaction_id": "transaction_easyfree-81-80",
+      "external_subscription_id": "frais_easyfree-81",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764565926.693
+    },
+    {
+      "transaction_id": "transaction_easyfree-82-81",
+      "external_subscription_id": "frais_easyfree-82",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764581394.154
+    },
+    {
+      "transaction_id": "transaction_easyfree-83-82",
+      "external_subscription_id": "frais_easyfree-83",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764566181.775
+    },
+    {
+      "transaction_id": "transaction_easyfree-84-83",
+      "external_subscription_id": "frais_easyfree-84",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764624748.522
+    },
+    {
+      "transaction_id": "transaction_easyfree-85-84",
+      "external_subscription_id": "frais_easyfree-85",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764588599.995
+    },
+    {
+      "transaction_id": "transaction_easyfree-86-85",
+      "external_subscription_id": "frais_easyfree-86",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764567712.779
+    },
+    {
+      "transaction_id": "transaction_easyfree-87-86",
+      "external_subscription_id": "frais_easyfree-87",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764615035.677
+    },
+    {
+      "transaction_id": "transaction_easyfree-88-87",
+      "external_subscription_id": "frais_easyfree-88",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764615898.474
+    },
+    {
+      "transaction_id": "transaction_easyfree-89-88",
+      "external_subscription_id": "frais_easyfree-89",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764588170.157
+    },
+    {
+      "transaction_id": "transaction_easyfree-90-89",
+      "external_subscription_id": "frais_easyfree-90",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764555336.418
+    },
+    {
+      "transaction_id": "transaction_easyfree-91-90",
+      "external_subscription_id": "frais_easyfree-91",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764586701.158
+    },
+    {
+      "transaction_id": "transaction_easyfree-92-91",
+      "external_subscription_id": "frais_easyfree-92",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764563171.224
+    },
+    {
+      "transaction_id": "transaction_easyfree-93-92",
+      "external_subscription_id": "frais_easyfree-93",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764584124.874
+    },
+    {
+      "transaction_id": "transaction_easyfree-94-93",
+      "external_subscription_id": "frais_easyfree-94",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764587616.399
+    },
+    {
+      "transaction_id": "transaction_easyfree-95-94",
+      "external_subscription_id": "frais_easyfree-95",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764583264.754
+    },
+    {
+      "transaction_id": "transaction_easyfree-96-95",
+      "external_subscription_id": "frais_easyfree-96",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764562297.427
+    },
+    {
+      "transaction_id": "transaction_easyfree-97-96",
+      "external_subscription_id": "frais_easyfree-97",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764578607.354
+    },
+    {
+      "transaction_id": "transaction_easyfree-98-97",
+      "external_subscription_id": "frais_easyfree-98",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764616711.700
+    },
+    {
+      "transaction_id": "transaction_easyfree-99-98",
+      "external_subscription_id": "frais_easyfree-99",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764595186.376
+    },
+    {
+      "transaction_id": "transaction_easyfree-100-99",
+      "external_subscription_id": "frais_easyfree-100",
+      "code": "retraitscb_easyfree",
+      "timestamp": 1764617537.121
+    }
+  ]
+}
